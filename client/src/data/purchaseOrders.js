@@ -1,0 +1,42 @@
+export const purchaseOrders = [
+  {
+    id: "PO-001",
+    supplierId: "SUP-001",
+    supplier: "Sharma Traders",
+    amount: 12000,
+    dueDate: "2026-12-28",
+    status: "Paid",
+  },
+  {
+    id: "PO-002",
+    supplierId: "SUP-002",
+    supplier: "Patil Distributors",
+    amount: 15000,
+    dueDate: "2026-12-29",
+    status: "Paid",
+  },
+  {
+    id: "PO-003",
+    supplierId: "SUP-003",
+    supplier: "Joshi Enterprises",
+    amount: 5500,
+    dueDate: "2026-12-30",
+    status: "Paid",
+  },
+  {
+    id: "PO-004",
+    supplierId: "SUP-004",
+    supplier: "Kale Foods",
+    amount: 8500,
+    dueDate: "2026-12-30",
+    status: "Awaiting Payment",
+  },
+  {
+    id: "PO-005",
+    supplierId: "SUP-001",
+    supplier: "Sharma Traders",
+    amount: 10000,
+    dueDate: "2026-12-31",
+    status: "Open",
+  },
+];
