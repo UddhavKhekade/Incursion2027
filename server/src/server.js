@@ -1,6 +1,7 @@
 import express from "express";
+import "dotenv/config";
 import cors from "cors";
-import dotenv from "dotenv";
+
 import supplierRoutes from "./routes/supplierRoutes.js";
 import pool from "./config/db.js";
 import purchaseOrderRoutes from "./routes/purchaseOrderRoutes.js";
@@ -10,7 +11,6 @@ import transactionRoutes from "./routes/transactionRoutes.js";
 import dashboardRoutes from "./routes/dashboardRoutes.js";
 import budgetRoutes from "./routes/budgetRoutes.js";
 
-dotenv.config();
 
 const app = express();
 
@@ -70,6 +70,6 @@ app.use("/api/budgets", budgetRoutes);
 
 
 // Start server
-app.listen(PORT, "127.0.0.1", () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server is running on http://127.0.0.1:${PORT}`);
 });
